@@ -351,7 +351,7 @@ Specify a region: `python privilege_analyzer.py --region us-east-1`
 
 ## License
 
-This lab is exclusive to the GRC Engineering Club community.
+MIT
 
 ## Resources
 
